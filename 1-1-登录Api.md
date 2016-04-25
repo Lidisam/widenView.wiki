@@ -25,8 +25,9 @@
     </tr>
 </table>
 * 返回字段说明：
-    * success:return 成功标识及视频信息
-    * error:return false及登录失败信息
+    * success:return true 及视频信息
+    * error:return false 及登录失败信息
 * 返回数据集合：
 
 >> fasdfasdf
+8484
